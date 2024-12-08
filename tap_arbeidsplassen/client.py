@@ -42,7 +42,7 @@ class arbeidsplassenStream(RESTStream):
     # Update this value if necessary or override `parse_response`.
     records_jsonpath = "$.content[*]"
     rest_method = "GET"
-    PAGE_SIZE = 1
+    PAGE_SIZE = 50
     TYPE_CONFORMANCE_LEVEL = TypeConformanceLevel.ROOT_ONLY
     is_sorted = False
 
@@ -78,8 +78,7 @@ class arbeidsplassenStream(RESTStream):
         headers = {}
         if "user_agent" in self.config:
             headers["User-Agent"] = self.config.get("user_agent")
-        # If not using an authenticator, you may also provide inline auth headers:
-        # headers["Private-Token"] = self.config.get("auth_token")  # noqa: ERA001
+
         return headers
 
 
@@ -90,7 +89,7 @@ class arbeidsplassenStream(RESTStream):
 
         start_date = self.get_starting_replication_key_value(context) or self.config.get("start_date", "2024-12-03")
         params = {
-            'size': 50,
+            'size': self.PAGE_SIZE,
             'updated': f'[{start_date},2030-12-31T00:00:00]' # self.config.get("start_date", "2021-01-01")
             }
 
@@ -101,51 +100,6 @@ class arbeidsplassenStream(RESTStream):
         self.logger.info(f"params: {params}")
         return params
 
-
-    # def get_url_params(
-    #     self,
-    #     context: Context | None,  # noqa: ARG002
-    #     next_page_token: t.Any | None,  # noqa: ANN401
-    # ) -> dict[str, t.Any]:
-    #     """Return a dictionary of values to be used in URL parameterization.
-
-    #     Args:
-    #         context: The stream context.
-    #         next_page_token: The next page index or value.
-
-    #     Returns:
-    #         A dictionary of URL query parameters.
-    #     """
-    #     params: dict = {}
-    #     # params["updated"] = self.config.get("start_date", "2021-01-01")
-    #     # if next_page_token:
-    #     #     params["page"] = next_page_token
-    #     # if self.replication_key:
-    #     #     params["sort"] = "asc"
-    #     #     params["order_by"] = self.replication_key
-    #     return params
-
-
-    def prepare_request_payload(
-        self,
-        context: Context | None,  # noqa: ARG002
-        next_page_token: t.Any | None,  # noqa: ARG002, ANN401
-    ) -> dict | None:
-        """Prepare the data payload for the REST API request.
-
-        By default, no payload will be sent (return None).
-
-        Args:
-            context: The stream context.
-            next_page_token: The next page index or value.
-
-        Returns:
-            A dictionary with the JSON body for a POST requests.
-        """
-        # TODO: Delete this method if no payload is required. (Most REST APIs.)
-
-
-        return None
 
     def parse_response(self, response: requests.Response) -> t.Iterable[dict]:
         """Parse the response and return an iterator of result records.
