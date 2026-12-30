@@ -1,0 +1,78 @@
+{
+  "uuid": "53f28b5b-86cb-4b77-8761-0ed5ec750c9c",
+  "ad_content": {
+    "uuid": "53f28b5b-86cb-4b77-8761-0ed5ec750c9c",
+    "published": "2026-12-22T20:24:15+01:00",
+    "expires": "2027-01-12T00:00:00+01:00",
+    "updated": "2026-12-27T15:19:30.337545+01:00",
+    "workLocations": [
+      {
+        "country": "NORGE",
+        "address": "Trondheimsveien 42A",
+        "city": "OSLO",
+        "postalCode": "0560",
+        "county": "OSLO",
+        "municipal": "OSLO"
+      }
+    ],
+    "contactList": [
+      {
+        "name": null,
+        "email": null,
+        "phone": "41388820",
+        "role": null,
+        "title": null
+      }
+    ],
+    "title": "Frisører søkes til salong i Oslo",
+    "description": "<section id=\"arb-aapningstekst\">\n<p>Er du frisør og glad i å møte mennesker? Vi søker to frisører til salongen vår på Trondheimsveien i Oslo. Her får du bruke håndverket ditt og bidra til gode kundeopplevelser. Oppstart snarest mulig.</p>\n</section>\n<section id=\"arb-serEtter\">\n<h2>Hva vi ser etter</h2>\n<p>Vi ser etter en frisør som liker faget og møter kundene med respekt og god service. Du jobber...",
+    "sourceurl": "",
+    "source": "Stillingsregistrering",
+    "applicationUrl": "",
+    "applicationDue": "Snarest",
+    "occupationCategories": [
+      {
+        "level1": "Salg og service",
+        "level2": "Frisør og velvære"
+      }
+    ],
+    "categoryList": [
+      {
+        "categoryType": "ESCO",
+        "code": "http://data.europa.eu/esco/occupation/099c6bb0-22d3-4c5d-8bf5-70910af381ef",
+        "name": "Frisør",
+        "description": "",
+        "score": 1.0
+      },
+      {
+        "categoryType": "JANZZ",
+        "code": "20020",
+        "name": "Frisør",
+        "description": "",
+        "score": 1.0
+      },
+      {
+        "categoryType": "STYRK08",
+        "code": "5141",
+        "name": "Frisører",
+        "description": "",
+        "score": 1.0
+      }
+    ],
+    "jobtitle": "Frisør",
+    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/53f28b5b-86cb-4b77-8761-0ed5ec750c9c",
+    "employer": {
+      "name": "Md Alzakour-damlakhi Frisør",
+      "orgnr": "930223603",
+      "description": "<p>MD Alzakour-damlakhi Frisør er en frisørsalong på Trondheimsveien i Oslo. Vi ønsker å gi kundene en god opplevelse og et resultat de trives med.</p>\n",
+      "homepage": ""
+    },
+    "engagementtype": "Fast",
+    "extent": "Heltid",
+    "starttime": "Etter avtale",
+    "positioncount": "2",
+    "sector": "Privat"
+  },
+  "sistEndret": "2026-12-27T15:19:30.337+01:00",
+  "status": "ACTIVE"
+}

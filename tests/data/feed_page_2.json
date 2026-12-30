@@ -1,0 +1,27 @@
+{
+  "version": "1.0",
+  "title": "Stillingsfeeden fra arbeidsplassen.no",
+  "home_page_url": "https://arbeidsplassen.nav.no",
+  "feed_url": "/api/v1/feed/page-2",
+  "description": "Feed med stillinger fra arbeidsplassen.no",
+  "next_url": null,
+  "id": "page-2",
+  "next_id": null,
+  "items": [
+    {
+      "id": "53f28b5b-86cb-4b77-8761-0ed5ec750c9c",
+      "url": "/api/v1/feedentry/53f28b5b-86cb-4b77-8761-0ed5ec750c9c",
+      "title": "Frisører søkes til salong i Oslo",
+      "content_text": "Stillingsannonse",
+      "date_modified": "2026-12-27T15:19:30.337+01:00",
+      "_feed_entry": {
+        "uuid": "53f28b5b-86cb-4b77-8761-0ed5ec750c9c",
+        "status": "ACTIVE",
+        "title": "Frisører søkes til salong i Oslo",
+        "businessName": "Md Alzakour-damlakhi Frisør",
+        "municipal": "OSLO",
+        "sistEndret": "2026-12-27T15:19:30.337+01:00"
+      }
+    }
+  ]
+}

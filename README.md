@@ -53,9 +53,19 @@ environment variable is set either in the terminal context or in the `.env` file
 
 ### Source Authentication and Authorization
 
-<!--
-Developer TODO: If your tap requires special access on the source system, or any special authentication requirements, provide those here.
--->
+The tap reads from the [NAV Job Vacancy Feed](https://navikt.github.io/pam-stilling-feed/)
+(`https://pam-stilling-feed.nav.no`). All requests require a signed JWT passed as a
+Bearer token in the `auth_token` setting. A rotating public token for experiments is
+available at <https://pam-stilling-feed.nav.no/api/publicToken>; for production use,
+register as a consumer by contacting nav.team.arbeidsplassen@nav.no.
+
+The `ads` stream pages through `/api/v1/feed` and fetches the full FeedAd document for
+every feed item via the item's `url` (`/api/v1/feedentry/{uuid}`). The first page
+request sends an `If-Modified-Since` header built from the state bookmark, or from
+`start_date` when no bookmark exists. Ads that NAV has stopped are masked and emitted
+without `ad_content`; they are still emitted with their `uuid`, `status` and
+`sistEndret`. Personal data in ad descriptions (person names, email addresses, long
+number sequences) is anonymized before records are emitted.
 
 ## Usage
 

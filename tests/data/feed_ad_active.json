@@ -1,0 +1,94 @@
+{
+  "uuid": "dcd5920a-b65e-43ff-aa19-e3761746a571",
+  "ad_content": {
+    "uuid": "dcd5920a-b65e-43ff-aa19-e3761746a571",
+    "published": "2026-12-20T01:12:06+01:00",
+    "expires": "2027-02-28T00:00:00+01:00",
+    "updated": "2026-12-21T08:44:24.758978+01:00",
+    "workLocations": [
+      {
+        "country": "NORGE",
+        "address": "Lunderød 42 - 47, 4824 Bjorbekk",
+        "city": "BJORBEKK",
+        "postalCode": "4824",
+        "county": "AGDER",
+        "municipal": "ARENDAL"
+      },
+      {
+        "country": "NORGE",
+        "address": null,
+        "city": null,
+        "postalCode": null,
+        "county": "AGDER",
+        "municipal": "ARENDAL"
+      },
+      {
+        "country": "NORGE",
+        "address": null,
+        "city": null,
+        "postalCode": null,
+        "county": "AGDER",
+        "municipal": null
+      }
+    ],
+    "contactList": [
+      {
+        "name": "Terje Eikin",
+        "email": "terje.eikin@derdubor.org",
+        "phone": "99450688",
+        "role": null,
+        "title": "Styremedlem"
+      }
+    ],
+    "title": "Vil du utvikle Nærmiljøaktiviteter på Asdal?",
+    "description": "<section id=\"arb-aapningstekst\">\n<p>Vi etablerer en frivilligsentral med planlagt kontor på Asdal skole og aktiviteter i området fra Strømmen til Løddesøl. Vi vil gjøre eksisterende tilbud bedre kjent og starte nye aktiviteter der det finnes udekkede behov.</p>\n</section>\n<section id=\"arb-serEtter\">\n<h2>Hva vi ser etter</h2>\n<p>Du tar initiativ, jobber strukturert og liker å få folk til å samarbei...",
+    "sourceurl": "",
+    "source": "Stillingsregistrering",
+    "applicationUrl": "https://derdubor.karrierestart.no/ledig-stilling/3054209",
+    "applicationDue": "Snarest",
+    "occupationCategories": [
+      {
+        "level1": "Kontor og økonomi",
+        "level2": "Ledelse, administrasjon og rådgivning"
+      }
+    ],
+    "categoryList": [
+      {
+        "categoryType": "ESCO",
+        "code": "http://data.europa.eu/esco/occupation/544cd9cf-e2ee-4ac0-8a02-7147af6b97d7",
+        "name": "Daglig leder",
+        "description": "",
+        "score": 1.0
+      },
+      {
+        "categoryType": "JANZZ",
+        "code": "313808",
+        "name": "Daglig leder",
+        "description": "",
+        "score": 1.0
+      },
+      {
+        "categoryType": "STYRK08",
+        "code": "1120",
+        "name": "Administrerende direktører",
+        "description": "",
+        "score": 1.0
+      }
+    ],
+    "jobtitle": "Daglig leder",
+    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/dcd5920a-b65e-43ff-aa19-e3761746a571",
+    "employer": {
+      "name": "Der Du Bor - (ddb)",
+      "orgnr": "928579972",
+      "description": "<p>Der du bor er en nettverksorganisasjon med 15 lokale Nærmiljøsenter på Sør-Østlandet.</p>\n<p>Les mer på www.derdubor.org</p>\n",
+      "homepage": "https://www.derdubor.org"
+    },
+    "engagementtype": "Engasjement",
+    "extent": "Heltid",
+    "starttime": "Etter avtale",
+    "positioncount": "1",
+    "sector": "Privat"
+  },
+  "sistEndret": "2026-12-21T08:44:24.758+01:00",
+  "status": "ACTIVE"
+}

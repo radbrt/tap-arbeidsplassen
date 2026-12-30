@@ -27,12 +27,16 @@ class Taparbeidsplassen(Tap):
             "start_date",
             th.StringType,
             required=False,
-            description="The start date to query from",
-            default="2024-01-01",
+            description=(
+                "The date/time to read the feed from (ISO 8601). Sent to the API "
+                "as an If-Modified-Since header. The state bookmark takes "
+                "precedence when it is more recent."
+            ),
+            default="2024-01-01T00:00:00Z",
         ),
     ).to_dict()
 
-    def discover_streams(self) -> list[streams.arbeidsplassenStream]:
+    def discover_streams(self) -> list[streams.AdsStream]:
         """Return a list of discovered streams.
 
         Returns:
